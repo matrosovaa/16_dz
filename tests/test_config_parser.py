@@ -7,7 +7,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from config_parser import (  # noqa: E402
+from config_parser import (
     ConfigurationError,
     parse_and_convert,
 )
