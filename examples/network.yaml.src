@@ -1,0 +1,16 @@
+var BASEPORT := 8000.0;
+var WORKERS := 4.0;
+var REPLICAS := (list 10.1 10.2 10.3);
+
+{
+    SERVICE => {
+        PORT => [+ BASEPORT 80.0],
+        THREADS => [+ WORKERS WORKERS],
+        REPLICACOUNT => [len REPLICAS]
+    },
+    LIMITS => {
+        CONNECTIONS => [+ 100.0 50.0],
+        TIMEOUT => 30.5
+    },
+    ALLOWED => (list 192.168 10.0)
+}

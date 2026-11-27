@@ -1,0 +1,16 @@
+var AISLES := (list 1.0 2.0 3.0 4.0);
+var PALLETCAPACITY := 500.0;
+
+{
+    WAREHOUSE => {
+        CODE => 1001.0,
+        AISLECOUNT => [len AISLES]
+    },
+    INVENTORY => {
+        MAXSTOCK => [+ PALLETCAPACITY 250.0],
+        ZONES => (list
+            { CAPACITY => 100.0, FREE => 40.5 }
+            { CAPACITY => 200.0, FREE => 75.0 }
+        )
+    }
+}
